@@ -3,7 +3,7 @@
 エンジニア集会の FANBOX 支援者の一覧です。VRChat のワールドにある支援者ボードが、入室時に `supporters.txt` を読み込んで表示します。
 
 - 読み込む URL: <https://vrengineermeetup.github.io/supporters/supporters.txt>
-- `supporters.txt` を書き換えて main に入れると、数分で反映されます。ワールドを上げ直す必要はありません。
+- `supporters.txt` を書き換えて main に入れると、10 分ほどで反映されます。ワールドを上げ直す必要はありません。
 - もうワールドにいる人には、入り直すまで反映されません。
 
 ## 書き方
